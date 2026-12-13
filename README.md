@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1202-smallest-string-with-swaps/) | Medium |
 | [1436-destination-city](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1436-destination-city/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauthamnholla/v2_py/tree/main/Python3/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gauthamnholla/v2_py/tree/main/Python3/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2109-adding-spaces-to-a-string](https://github.com/gauthamnholla/v2_py/tree/main/Python3/2109-adding-spaces-to-a-string/) | Medium |
