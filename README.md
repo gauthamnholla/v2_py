@@ -349,6 +349,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/gauthamnholla/v2_py/tree/main/Python3/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/gauthamnholla/v2_py/tree/main/Python3/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gauthamnholla/v2_py/tree/main/Python3/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1201-ugly-number-iii/) | Medium |
@@ -477,6 +478,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/gauthamnholla/v2_py/tree/main/Python3/0319-bulb-switcher/) | Medium |
 | [4062-transform-array-using-pair-operations](https://github.com/gauthamnholla/v2_py/tree/main/Python3/4062-transform-array-using-pair-operations/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
