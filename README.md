@@ -531,6 +531,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0776-split-bst](https://github.com/gauthamnholla/v2_py/tree/main/Python3/0776-split-bst/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1740-find-distance-in-a-binary-tree](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1740-find-distance-in-a-binary-tree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gauthamnholla/v2_py/tree/main/Python3/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -549,6 +550,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0776-split-bst](https://github.com/gauthamnholla/v2_py/tree/main/Python3/0776-split-bst/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 ## Memoization
 | Problem Name | Difficulty |
@@ -562,6 +564,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0776-split-bst](https://github.com/gauthamnholla/v2_py/tree/main/Python3/0776-split-bst/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1740-find-distance-in-a-binary-tree](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1740-find-distance-in-a-binary-tree/) | Medium |
 ## Fermat's Little Theorem
@@ -754,4 +757,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1740-find-distance-in-a-binary-tree](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1740-find-distance-in-a-binary-tree/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0776-split-bst](https://github.com/gauthamnholla/v2_py/tree/main/Python3/0776-split-bst/) | Medium |
 <!---LeetCode Topics End-->
