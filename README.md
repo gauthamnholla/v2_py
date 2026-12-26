@@ -317,6 +317,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1357-apply-discount-every-n-orders](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1357-apply-discount-every-n-orders/) | Medium |
 | [1436-destination-city](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1436-destination-city/) | Easy |
 | [1630-arithmetic-subarrays](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1630-arithmetic-subarrays/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1740-find-distance-in-a-binary-tree/) | Medium |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/gauthamnholla/v2_py/tree/main/Python3/2133-check-if-every-row-and-column-contains-all-numbers/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/gauthamnholla/v2_py/tree/main/Python3/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/gauthamnholla/v2_py/tree/main/Python3/2295-replace-elements-in-an-array/) | Medium |
@@ -431,6 +432,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1267-count-servers-that-communicate/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1740-find-distance-in-a-binary-tree/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1992-find-all-groups-of-farmland/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/gauthamnholla/v2_py/tree/main/Python3/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Heap (Priority Queue)
@@ -530,6 +532,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
+| [1740-find-distance-in-a-binary-tree](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1740-find-distance-in-a-binary-tree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gauthamnholla/v2_py/tree/main/Python3/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3425-longest-special-path](https://github.com/gauthamnholla/v2_py/tree/main/Python3/3425-longest-special-path/) | Hard |
 | [3486-longest-special-path-ii](https://github.com/gauthamnholla/v2_py/tree/main/Python3/3486-longest-special-path-ii/) | Hard |
@@ -560,6 +563,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
+| [1740-find-distance-in-a-binary-tree](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1740-find-distance-in-a-binary-tree/) | Medium |
 ## Fermat's Little Theorem
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -596,6 +600,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1267-count-servers-that-communicate/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1740-find-distance-in-a-binary-tree/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/gauthamnholla/v2_py/tree/main/Python3/2097-valid-arrangement-of-pairs/) | Hard |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/gauthamnholla/v2_py/tree/main/Python3/2127-maximum-employees-to-be-invited-to-a-meeting/) | Hard |
@@ -741,4 +746,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gauthamnholla/v2_py/tree/main/Python3/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Binary Lifting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1740-find-distance-in-a-binary-tree](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1740-find-distance-in-a-binary-tree/) | Medium |
+## Lowest Common Ancestor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1740-find-distance-in-a-binary-tree](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1740-find-distance-in-a-binary-tree/) | Medium |
 <!---LeetCode Topics End-->
