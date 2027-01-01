@@ -405,6 +405,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/gauthamnholla/v2_py/tree/main/Python3/0278-first-bad-version/) | Easy |
 | [1201-ugly-number-iii](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/gauthamnholla/v2_py/tree/main/Python3/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gauthamnholla/v2_py/tree/main/Python3/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -776,4 +777,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0776-split-bst](https://github.com/gauthamnholla/v2_py/tree/main/Python3/0776-split-bst/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/gauthamnholla/v2_py/tree/main/Python3/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
